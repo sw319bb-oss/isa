@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қазақ даласы • Қош келдіңіз!</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+        
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to bottom, #87CEEB, #F0E68C);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/id/1015/1920/1080') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+        
+        h1 {
+            font-size: 4.5rem;
+            margin: 0;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.6);
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            margin: 20px 0;
+        }
+        
+        nav {
+            background: #2E8B57;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 0;
+            padding: 0;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        nav a:hover {
+            color: #FFD700;
+        }
+        
+        section {
+            padding: 80px 10%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .about {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        footer {
+            background: #1E3A2F;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        button {
+            background: #FF4500;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #FF8C00;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>ҚАЗАҚ ДАЛАСЫ</h1>
+            <p class="subtitle">Кең дала, мәңгілік аспан және қазақ рухы</p>
+            <button onclick="alert('Қош келдіңіз! 🌾')">Саяхатқа шығу</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">Біз туралы</a></li>
+            <li><a href="#places">Жерлер</a></li>
+            <li><a href="#culture">Мәдениет</a></li>
+            <li><a href="#contact">Байланыс</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="about">
+        <h2 style="text-align:center; font-size:2.8rem;">Қош келдіңіз, қонақ!</h2>
+        <p style="text-align:center; font-size:1.3rem; max-width:800px; margin:30px auto;">
+            Бұл сайт — Қазақстанның сұлу табиғаты мен бай мәдениетін таныстыратын рандомды виртуалды саяхат. 
+            Кең байтақ даламызды, тауларды, көлдерді және қазақтың дәстүрлерін бірге аралайық!
+        </p>
+    </section>
+
+    <section id="places">
+        <h2 style="text-align:center; font-size:2.5rem; margin-bottom:50px;">Танымал жерлер</h2>
+        
+        <div class="cards">
+            <div class="card">
+                <img src="https://picsum.photos/id/1015/600/400" alt="Бұрабай">
+                <div style="padding:20px;">
+                    <h3>Бұрабай көлдері</h3>
+                    <p>Қазақстанның «Швейцариясы». Таулар, орман және кристальдай таза су.</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="https://picsum.photos/id/133/600/400" alt="Алматы">
+                <div style="padding:20px;">
+                    <h3>Алматы қаласы</h3>
+                    <p>Алма бағы, Медеу және Көк Төбе — қалаға келген әрбір адамның міндетті орны.</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="https://picsum.photos/id/201/600/400" alt="Астана">
+                <div style="padding:20px;">
+                    <h3>Астана (Нұр-Сұлтан)</h3>
+                    <p>Заманауи сәулет және қазақтың жаңа рухының символы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="culture" style="background:#FFF8DC;">
+        <h2 style="text-align:center; font-size:2.5rem;">Қазақ мәдениеті</h2>
+        <p style="text-align:center; max-width:900px; margin:40px auto; font-size:1.2rem;">
+            Қазақ халқы — дала поэзиясының, домбыраның және қонақжайлылықтың елі. 
+            Наурыз мерекесі, той-томалақтар, ән мен күй — осының бәрі біздің байлығымыз.
+        </p>
+        <div style="text-align:center;">
+            <button onclick="alert('Домбыраның үні естіліп тұр ма? 🎶')">Домбыра тыңдау</button>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p><strong>Қазақ даласы</strong> — рандомды сайт 2026</p>
+        <p>Сізге ұнады ма? 🌟 <br> Рахмет! Қайта келіңіз.</p>
+        <p style="margin-top:30px; font-size:0.9rem;">Бұл сайт тек қызық үшін жасалды. Барлық суреттер — иллюстрация.</p>
+    </footer>
+
+</body>
+</html>
